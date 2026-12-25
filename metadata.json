@@ -1,0 +1,6 @@
+{
+  "name": "ZELVO STUDIO",
+  "description": "Contemporary menswear and womenswear storefront featuring architectural wool-blend trousers, 460 GSM loopback hoodies, and refined studio essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
